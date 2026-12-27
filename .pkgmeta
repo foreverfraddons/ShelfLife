@@ -1,0 +1,9 @@
+package-as: ShelfLife
+
+move-folders:
+  ShelfLife/ShelfLife: ShelfLife
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
