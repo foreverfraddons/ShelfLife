@@ -2,15 +2,17 @@
 ## Title: |cffe0a87fShelf Life|r
 ## Notes: A row of icons at the edge of your screen that grow under the mouse: windows, game menu, bags, items, spells and macros you drag in.
 ## Author: Fatedfr
-## Version: 0.1.0
+## Version: 0.2.0
 ## SavedVariables: ShelfLifeDB
 ## IconTexture: Interface\AddOns\ShelfLife\Media\icon
 ## OptionalDeps: CommandCenter
 ## X-License: All rights reserved
+## Group: TheCollective
 
 Kit\Core.lua
 Kit\Widgets.lua
 Kit\Arrange.lua
+Kit\Editor.lua
 Kit\Window.lua
 Things.lua
 Main.lua
